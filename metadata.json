@@ -1,0 +1,6 @@
+{
+  "name": "Portafolio VIS Pereira & Dosquebradas",
+  "description": "Dashboard inmobiliario B2B para constructores e inversionistas de proyectos VIS/VIP y usos mixtos en Pereira y Dosquebradas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
