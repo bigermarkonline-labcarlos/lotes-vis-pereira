@@ -443,34 +443,34 @@ export const PROJECTS_DATA: LandProject[] = [
     },
     regulatoryCategory: 'plan-parcial',
     regulatoryStatusLabel: {
-      es: 'En Plan Parcial',
-      en: 'In Partial Plan',
+      es: 'Lote urbano · Proyecto para parcelar',
+      en: 'Urban lot · Parcelation project',
     },
     soilClassification: {
-      es: 'Pequeños cerritos, tierra plana, ondulada y con bajas pendientes',
-      en: 'Small hills, flat land, undulating and with gentle slopes',
+      es: 'Suelo urbano para parcelación · Tierra con pequeños cerritos, plana y ondulada',
+      en: 'Urban land for parcelation · Land with small hills, flat and undulating areas',
     },
     reportedTotalAreaM2: 628000,
     subLots: [
       {
         label: { es: 'Lote 1', en: 'Lot 1' },
         areaM2: 157000,
-        soilType: { es: 'Rural', en: 'Rural' },
+        soilType: { es: 'Urbano', en: 'Urban' },
       },
       {
         label: { es: 'Lote 2', en: 'Lot 2' },
         areaM2: 157000,
-        soilType: { es: 'Rural', en: 'Rural' },
+        soilType: { es: 'Urbano', en: 'Urban' },
       },
       {
         label: { es: 'Lote 3', en: 'Lot 3' },
         areaM2: 157000,
-        soilType: { es: 'Rural', en: 'Rural' },
+        soilType: { es: 'Urbano', en: 'Urban' },
       },
       {
         label: { es: 'Lote 4', en: 'Lot 4' },
         areaM2: 157000,
-        soilType: { es: 'Rural', en: 'Rural' },
+        soilType: { es: 'Urbano', en: 'Urban' },
       },
     ],
     housingUnits: 4,
@@ -488,6 +488,10 @@ export const PROJECTS_DATA: LandProject[] = [
       en: 'Price: $75,000 per m² · Total Sale Price: $47.100 million · 35 Hectares can be sold.',
     },
     normativeDetails: [
+      {
+        es: 'Finca con nombre comercial, clasificada como lote urbano para fines de parcelación.',
+        en: 'Commercially named finca, classified as urban land for parcelation purposes.',
+      },
       {
         es: 'La propiedad está dividida en 4 escrituras.',
         en: 'The property is divided into 4 deeds.',
