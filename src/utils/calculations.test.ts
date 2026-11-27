@@ -15,31 +15,28 @@ import {
   WHATSAPP_DIGITS,
 } from './whatsapp';
 
-test('dataset includes exactly all 7 projects from the PDF', () => {
-  assert.equal(PROJECTS_DATA.length, 7);
+test('dataset includes exactly all catalog properties', () => {
+  assert.equal(PROJECTS_DATA.length, 9);
   assert.deepEqual(
     PROJECTS_DATA.map((p) => p.orderNumber),
-    [1, 2, 3, 4, 5, 6, 7]
+    [1, 2, 3, 4, 6, 5, 6, 7, 8]
   );
 });
 
 test('KPI aggregation sums total area, units, commercial area, and maturity correctly', () => {
   const kpis = computePortfolioKPIs(PROJECTS_DATA);
-  assert.equal(kpis.activeCount, 7);
-  // 69972 + 64372 + 179647 + 9848 + 14281 + 5868 + 20000 = 363988
-  assert.equal(kpis.totalAreaM2, 363988);
+  assert.equal(kpis.activeCount, 9);
+  assert.equal(kpis.totalAreaM2, 1091988);
   assert.equal(kpis.minPriceMM, 2800);
-  assert.equal(kpis.maxPriceMM, 44700);
-  // 11196 + 19372 + 44700 + 2800 + 15000 + 3000 + 4400 = 100468
-  assert.equal(kpis.totalPortfolioPriceMM, 100468);
-  // 280 + 350 + 0(null) + 65 + 290 + 130 + 152 = 1267
-  assert.equal(kpis.totalHousingUnits, 1267);
-  assert.equal(kpis.projectsWithUnitsCount, 6);
+  assert.equal(kpis.maxPriceMM, 47100);
+  assert.equal(kpis.totalPortfolioPriceMM, 152568);
+  assert.equal(kpis.totalHousingUnits, 1271);
+  assert.equal(kpis.projectsWithUnitsCount, 7);
   // 3500 + 6000 + 0 + 0 + 0 + 0 + 180 = 9680
   assert.equal(kpis.totalCommercialM2, 9680);
   assert.equal(kpis.maturityCounts.licenciaVigente, 1);
-  assert.equal(kpis.maturityCounts.planParcial, 5);
-  assert.equal(kpis.maturityCounts.requierePlanParcial, 1);
+  assert.equal(kpis.maturityCounts.planParcial, 6);
+  assert.equal(kpis.maturityCounts.requierePlanParcial, 2);
 });
 
 test('filtering by sector, regulatory status, price, and search text works accurately', () => {
@@ -51,8 +48,9 @@ test('filtering by sector, regulatory status, price, and search text works accur
     maxPriceMM: 50000,
     maxPricePerM2COP: 2000000,
   });
-  assert.equal(dosquebradas.length, 1);
+  assert.equal(dosquebradas.length, 2);
   assert.equal(dosquebradas[0].id, 'bella-vista-dosquebradas');
+  assert.equal(dosquebradas[1].id, 'lote-urbano-dosquebradas');
 
   const cardalSearch = filterProjects(PROJECTS_DATA, {
     search: 'cardal',
@@ -74,13 +72,13 @@ test('filtering by sector, regulatory status, price, and search text works accur
   });
   assert.deepEqual(
     lowTicket.map((p) => p.id),
-    ['condina-nuevo-sol', 'cuba-cardal-2', 'cuba-cardal-3']
+    ['condina-nuevo-sol', 'cuba-cardal-2', 'cuba-cardal-3', 'lote-urbano-dosquebradas']
   );
 });
 
 test('sorting by price, area, and units works in ascending and descending order', () => {
   const byPriceDesc = sortProjects(PROJECTS_DATA, 'price', 'desc');
-  assert.equal(byPriceDesc[0].id, 'bella-vista-dosquebradas');
+  assert.equal(byPriceDesc[0].id, 'finca-premium');
   assert.equal(byPriceDesc[byPriceDesc.length - 1].id, 'condina-nuevo-sol');
 
   const byAreaAsc = sortProjects(PROJECTS_DATA, 'area', 'asc');

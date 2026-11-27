@@ -754,4 +754,70 @@ export const PROJECTS_DATA: LandProject[] = [
     ],
     pdfPagesRef: 'Pág. 23',
   },
+  {
+    id: 'lote-urbano-dosquebradas',
+    orderNumber: 8,
+    name: {
+      es: '8. Lote Urbano en Dosquebradas',
+      en: '8. Urban Lot in Dosquebradas',
+    },
+    shortName: 'Lote Urbano Dosquebradas',
+    municipality: 'Dosquebradas',
+    sectorCategory: 'frailes-dosquebradas',
+    locationLabel: {
+      es: 'Dosquebradas',
+      en: 'Dosquebradas',
+    },
+    regulatoryCategory: 'requiere-plan-parcial',
+    regulatoryStatusLabel: {
+      es: 'Lote urbano · Información urbanística por confirmar',
+      en: 'Urban lot · Zoning information to be confirmed',
+    },
+    soilClassification: {
+      es: 'Suelo urbano',
+      en: 'Urban land',
+    },
+    reportedTotalAreaM2: 100000,
+    housingUnits: null,
+    unitsStatus: {
+      es: 'Número de viviendas por determinar',
+      en: 'Housing units to be determined',
+    },
+    approvedAreas: {},
+    commercialAreaM2: 0,
+    totalPriceMM: 5000,
+    pricePerM2COP: null,
+    computedPricePerM2COP: 50000,
+    priceNotes: {
+      es: 'Precio total: $5.000 millones ($50.000 / m² implícito sobre 100.000 m²).',
+      en: 'Total price: $5,000M COP ($50,000 COP / m² implied over 100,000 m²).',
+    },
+    normativeDetails: [
+      {
+        es: 'Lote urbano ubicado en Dosquebradas.',
+        en: 'Urban lot located in Dosquebradas.',
+      },
+      {
+        es: 'No se suministró información adicional sobre licencias, planes parciales o proyecto de vivienda.',
+        en: 'No additional information was supplied regarding licenses, partial plans, or housing projects.',
+      },
+    ],
+    visuals: [
+      {
+        id: 'dosquebradas-aerea',
+        src: '/assets/pdf-visuals/dosquebradas_lote_100000_aerea.jpg',
+        pdfPage: 0,
+        kind: 'satellite',
+        title: {
+          es: 'Vista aérea del lote',
+          en: 'Aerial view of the lot',
+        },
+        caption: {
+          es: 'Imagen aérea adjunta que muestra la ubicación aproximada del lote.',
+          en: 'Attached aerial image showing the approximate location of the lot.',
+        },
+      },
+    ],
+    pdfPagesRef: 'Imagen adjunta',
+  },
 ];
