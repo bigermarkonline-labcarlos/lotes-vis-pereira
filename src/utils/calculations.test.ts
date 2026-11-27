@@ -19,7 +19,7 @@ test('dataset includes exactly all catalog properties', () => {
   assert.equal(PROJECTS_DATA.length, 9);
   assert.deepEqual(
     PROJECTS_DATA.map((p) => p.orderNumber),
-    [1, 2, 3, 4, 6, 5, 6, 7, 8]
+    [1, 2, 3, 4, 5, 6, 7, 8, 9]
   );
 });
 

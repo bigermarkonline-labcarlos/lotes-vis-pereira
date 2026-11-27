@@ -429,10 +429,10 @@ export const PROJECTS_DATA: LandProject[] = [
   },
   {
     id: 'finca-premium',
-    orderNumber: 6,
+    orderNumber: 5,
     name: {
-      es: 'Finca Premium Con Destinación Para Parcelación',
-      en: 'Finca Premium With Parcelation Destination',
+      es: '5. Finca Premium Con Destinación Para Parcelación',
+      en: '5. Finca Premium With Parcelation Destination',
     },
     shortName: 'Finca Premium',
     municipality: 'Pereira',
@@ -512,10 +512,10 @@ export const PROJECTS_DATA: LandProject[] = [
   },
   {
     id: 'el-cardal-1',
-    orderNumber: 5,
+    orderNumber: 6,
     name: {
-      es: '5. Lote El Cardal 1',
-      en: '5. El Cardal 1 Lot',
+      es: '6. Lote El Cardal 1',
+      en: '6. El Cardal 1 Lot',
     },
     shortName: 'El Cardal 1',
     municipality: 'Pereira',
@@ -612,10 +612,10 @@ export const PROJECTS_DATA: LandProject[] = [
   },
   {
     id: 'cuba-cardal-2',
-    orderNumber: 6,
+    orderNumber: 7,
     name: {
-      es: '6. Lote Cuba - Cardal 2',
-      en: '6. Cuba - Cardal 2 Lot',
+      es: '7. Lote Cuba - Cardal 2',
+      en: '7. Cuba - Cardal 2 Lot',
     },
     shortName: 'Cuba - Cardal 2',
     municipality: 'Pereira',
@@ -687,10 +687,10 @@ export const PROJECTS_DATA: LandProject[] = [
   },
   {
     id: 'cuba-cardal-3',
-    orderNumber: 7,
+    orderNumber: 8,
     name: {
-      es: '7. Lote Cuba - Cardal 3',
-      en: '7. Cuba - Cardal 3 Lot',
+      es: '8. Lote Cuba - Cardal 3',
+      en: '8. Cuba - Cardal 3 Lot',
     },
     shortName: 'Cuba - Cardal 3',
     municipality: 'Pereira',
@@ -760,10 +760,10 @@ export const PROJECTS_DATA: LandProject[] = [
   },
   {
     id: 'lote-urbano-dosquebradas',
-    orderNumber: 8,
+    orderNumber: 9,
     name: {
-      es: '8. Lote Urbano en Dosquebradas',
-      en: '8. Urban Lot in Dosquebradas',
+      es: '9. Lote Urbano en Dosquebradas',
+      en: '9. Urban Lot in Dosquebradas',
     },
     shortName: 'Lote Urbano Dosquebradas',
     municipality: 'Dosquebradas',
