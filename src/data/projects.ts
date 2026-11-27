@@ -428,6 +428,85 @@ export const PROJECTS_DATA: LandProject[] = [
     pdfPagesRef: 'Págs. 18–19',
   },
   {
+    id: 'finca-premium',
+    orderNumber: 6,
+    name: {
+      es: 'Finca Premium Con Destinación Para Parcelación',
+      en: 'Finca Premium With Parcelation Destination',
+    },
+    shortName: 'Finca Premium',
+    municipality: 'Pereira',
+    sectorCategory: 'condina',
+    locationLabel: {
+      es: 'El Tigre Cerritos',
+      en: 'El Tigre Cerritos',
+    },
+    regulatoryCategory: 'plan-parcial',
+    regulatoryStatusLabel: {
+      es: 'En Plan Parcial',
+      en: 'In Partial Plan',
+    },
+    soilClassification: {
+      es: 'Pequeños cerritos, tierra plana, ondulada y con bajas pendientes',
+      en: 'Small hills, flat land, undulating and with gentle slopes',
+    },
+    reportedTotalAreaM2: 628000,
+    subLots: [
+      {
+        label: { es: 'Lote 1', en: 'Lot 1' },
+        areaM2: 157000,
+        soilType: { es: 'Rural', en: 'Rural' },
+      },
+      {
+        label: { es: 'Lote 2', en: 'Lot 2' },
+        areaM2: 157000,
+        soilType: { es: 'Rural', en: 'Rural' },
+      },
+      {
+        label: { es: 'Lote 3', en: 'Lot 3' },
+        areaM2: 157000,
+        soilType: { es: 'Rural', en: 'Rural' },
+      },
+      {
+        label: { es: 'Lote 4', en: 'Lot 4' },
+        areaM2: 157000,
+        soilType: { es: 'Rural', en: 'Rural' },
+      },
+    ],
+    housingUnits: 4,
+    unitsStatus: {
+      es: '4 viviendas',
+      en: '4 housing units',
+    },
+    approvedAreas: {},
+    commercialAreaM2: 0,
+    totalPriceMM: 47100,
+    pricePerM2COP: 75000,
+    computedPricePerM2COP: Math.round((47100 * 1_000_000) / 628000),
+    priceNotes: {
+      es: 'Precio: $75.000 x m² · Precio Total Venta: $47.100 millones · Se puede vender 35 Hectáreas.',
+      en: 'Price: $75,000 per m² · Total Sale Price: $47.100 million · 35 Hectares can be sold.',
+    },
+    normativeDetails: [
+      {
+        es: 'La propiedad está dividida en 4 escrituras.',
+        en: 'The property is divided into 4 deeds.',
+      },
+      {
+        es: 'Proyecto para parcelar con destino a parcelación.',
+        en: 'Parcelation project with parcelation destination.',
+      },
+    ],
+    topographyNotes: {
+      es: 'El Terreno está conformado por pequeños cerritos, tierra plana, ondulada y con bajas pendientes.',
+      en: 'The terrain is composed of small hills, flat land, undulating and with gentle slopes.',
+    },
+    utilitiesNotes: undefined,
+    auditDiscrepancyNote: undefined,
+    visuals: [],
+    pdfPagesRef: '',
+  },
+  {
     id: 'el-cardal-1',
     orderNumber: 5,
     name: {
